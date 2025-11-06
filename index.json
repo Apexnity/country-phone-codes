@@ -1,0 +1,2653 @@
+[
+    {
+        "name": "Andorra",
+        "code": "AD",
+        "emoji": "🇦🇩",
+        "unicode": "U+1F1E6 U+1F1E9",
+        "countryCode": "+376",
+        "phoneLength": [
+            6,
+            6
+        ]
+    },
+    {
+        "name": "United Arab Emirates",
+        "code": "AE",
+        "emoji": "🇦🇪",
+        "unicode": "U+1F1E6 U+1F1EA",
+        "countryCode": "+971",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Afghanistan",
+        "code": "AF",
+        "emoji": "🇦🇫",
+        "unicode": "U+1F1E6 U+1F1EB",
+        "countryCode": "+93",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Antigua & Barbuda",
+        "code": "AG",
+        "emoji": "🇦🇬",
+        "unicode": "U+1F1E6 U+1F1EC",
+        "countryCode": "+1268",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "Anguilla",
+        "code": "AI",
+        "emoji": "🇦🇮",
+        "unicode": "U+1F1E6 U+1F1EE",
+        "countryCode": "+1264",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "Albania",
+        "code": "AL",
+        "emoji": "🇦🇱",
+        "unicode": "U+1F1E6 U+1F1F1",
+        "countryCode": "+355",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Armenia",
+        "code": "AM",
+        "emoji": "🇦🇲",
+        "unicode": "U+1F1E6 U+1F1F2",
+        "countryCode": "+374",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Angola",
+        "code": "AO",
+        "emoji": "🇦🇴",
+        "unicode": "U+1F1E6 U+1F1F4",
+        "countryCode": "+244",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Antarctica",
+        "code": "AQ",
+        "emoji": "🇦🇶",
+        "unicode": "U+1F1E6 U+1F1F6",
+        "countryCode": "+672",
+        "phoneLength": [
+            6,
+            6
+        ]
+    },
+    {
+        "name": "Argentina",
+        "code": "AR",
+        "emoji": "🇦🇷",
+        "unicode": "U+1F1E6 U+1F1F7",
+        "countryCode": "+54",
+        "phoneLength": [
+            10,
+            11
+        ]
+    },
+    {
+        "name": "American Samoa",
+        "code": "AS",
+        "emoji": "🇦🇸",
+        "unicode": "U+1F1E6 U+1F1F8",
+        "countryCode": "+1684",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "Austria",
+        "code": "AT",
+        "emoji": "🇦🇹",
+        "unicode": "U+1F1E6 U+1F1F9",
+        "countryCode": "+43",
+        "phoneLength": [
+            10,
+            11
+        ]
+    },
+    {
+        "name": "Australia",
+        "code": "AU",
+        "emoji": "🇦🇺",
+        "unicode": "U+1F1E6 U+1F1FA",
+        "countryCode": "+61",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Aruba",
+        "code": "AW",
+        "emoji": "🇦🇼",
+        "unicode": "U+1F1E6 U+1F1FC",
+        "countryCode": "+297",
+        "phoneLength": [
+            7,
+            7
+        ]
+    },
+    {
+        "name": "Åland Islands",
+        "code": "AX",
+        "emoji": "🇦🇽",
+        "unicode": "U+1F1E6 U+1F1FD",
+        "countryCode": "+358",
+        "phoneLength": [
+            9,
+            10
+        ]
+    },
+    {
+        "name": "Azerbaijan",
+        "code": "AZ",
+        "emoji": "🇦🇿",
+        "unicode": "U+1F1E6 U+1F1FF",
+        "countryCode": "+994",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Bosnia & Herzegovina",
+        "code": "BA",
+        "emoji": "🇧🇦",
+        "unicode": "U+1F1E7 U+1F1E6",
+        "countryCode": "+387",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Barbados",
+        "code": "BB",
+        "emoji": "🇧🇧",
+        "unicode": "U+1F1E7 U+1F1E7",
+        "countryCode": "+1246",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "Bangladesh",
+        "code": "BD",
+        "emoji": "🇧🇩",
+        "unicode": "U+1F1E7 U+1F1E9",
+        "countryCode": "+880",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "Belgium",
+        "code": "BE",
+        "emoji": "🇧🇪",
+        "unicode": "U+1F1E7 U+1F1EA",
+        "countryCode": "+32",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Burkina Faso",
+        "code": "BF",
+        "emoji": "🇧🇫",
+        "unicode": "U+1F1E7 U+1F1EB",
+        "countryCode": "+226",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Bulgaria",
+        "code": "BG",
+        "emoji": "🇧🇬",
+        "unicode": "U+1F1E7 U+1F1EC",
+        "countryCode": "+359",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Bahrain",
+        "code": "BH",
+        "emoji": "🇧🇭",
+        "unicode": "U+1F1E7 U+1F1ED",
+        "countryCode": "+973",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Burundi",
+        "code": "BI",
+        "emoji": "🇧🇮",
+        "unicode": "U+1F1E7 U+1F1EE",
+        "countryCode": "+257",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Benin",
+        "code": "BJ",
+        "emoji": "🇧🇯",
+        "unicode": "U+1F1E7 U+1F1EF",
+        "countryCode": "+229",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "St. Barthélemy",
+        "code": "BL",
+        "emoji": "🇧🇱",
+        "unicode": "U+1F1E7 U+1F1F1",
+        "countryCode": "+590",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Bermuda",
+        "code": "BM",
+        "emoji": "🇧🇲",
+        "unicode": "U+1F1E7 U+1F1F2",
+        "countryCode": "+1441",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "Brunei",
+        "code": "BN",
+        "emoji": "🇧🇳",
+        "unicode": "U+1F1E7 U+1F1F3",
+        "countryCode": "+673",
+        "phoneLength": [
+            7,
+            7
+        ]
+    },
+    {
+        "name": "Bolivia",
+        "code": "BO",
+        "emoji": "🇧🇴",
+        "unicode": "U+1F1E7 U+1F1F4",
+        "countryCode": "+591",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Brazil",
+        "code": "BR",
+        "emoji": "🇧🇷",
+        "unicode": "U+1F1E7 U+1F1F7",
+        "countryCode": "+55",
+        "phoneLength": [
+            10,
+            11
+        ]
+    },
+    {
+        "name": "Bahamas",
+        "code": "BS",
+        "emoji": "🇧🇸",
+        "unicode": "U+1F1E7 U+1F1F8",
+        "countryCode": "+1242",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "Bhutan",
+        "code": "BT",
+        "emoji": "🇧🇹",
+        "unicode": "U+1F1E7 U+1F1F9",
+        "countryCode": "+975",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Botswana",
+        "code": "BW",
+        "emoji": "🇧🇼",
+        "unicode": "U+1F1E7 U+1F1FC",
+        "countryCode": "+267",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Belarus",
+        "code": "BY",
+        "emoji": "🇧🇾",
+        "unicode": "U+1F1E7 U+1F1FE",
+        "countryCode": "+375",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Belize",
+        "code": "BZ",
+        "emoji": "🇧🇿",
+        "unicode": "U+1F1E7 U+1F1FF",
+        "countryCode": "+501",
+        "phoneLength": [
+            7,
+            7
+        ]
+    },
+    {
+        "name": "Canada",
+        "code": "CA",
+        "emoji": "🇨🇦",
+        "unicode": "U+1F1E8 U+1F1E6",
+        "countryCode": "+1",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "Cocos (Keeling) Islands",
+        "code": "CC",
+        "emoji": "🇨🇨",
+        "unicode": "U+1F1E8 U+1F1E8",
+        "countryCode": "+61",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Congo - Kinshasa",
+        "code": "CD",
+        "emoji": "🇨🇩",
+        "unicode": "U+1F1E8 U+1F1E9",
+        "countryCode": "+243",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Central African Republic",
+        "code": "CF",
+        "emoji": "🇨🇫",
+        "unicode": "U+1F1E8 U+1F1EB",
+        "countryCode": "+236",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Congo - Brazzaville",
+        "code": "CG",
+        "emoji": "🇨🇬",
+        "unicode": "U+1F1E8 U+1F1EC",
+        "countryCode": "+242",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Switzerland",
+        "code": "CH",
+        "emoji": "🇨🇭",
+        "unicode": "U+1F1E8 U+1F1ED",
+        "countryCode": "+41",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Côte d’Ivoire",
+        "code": "CI",
+        "emoji": "🇨🇮",
+        "unicode": "U+1F1E8 U+1F1EE",
+        "countryCode": "+225",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "Cook Islands",
+        "code": "CK",
+        "emoji": "🇨🇰",
+        "unicode": "U+1F1E8 U+1F1F0",
+        "countryCode": "+682",
+        "phoneLength": [
+            5,
+            5
+        ]
+    },
+    {
+        "name": "Chile",
+        "code": "CL",
+        "emoji": "🇨🇱",
+        "unicode": "U+1F1E8 U+1F1F1",
+        "countryCode": "+56",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Cameroon",
+        "code": "CM",
+        "emoji": "🇨🇲",
+        "unicode": "U+1F1E8 U+1F1F2",
+        "countryCode": "+237",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "China",
+        "code": "CN",
+        "emoji": "🇨🇳",
+        "unicode": "U+1F1E8 U+1F1F3",
+        "countryCode": "+86",
+        "phoneLength": [
+            11,
+            11
+        ]
+    },
+    {
+        "name": "Colombia",
+        "code": "CO",
+        "emoji": "🇨🇴",
+        "unicode": "U+1F1E8 U+1F1F4",
+        "countryCode": "+57",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "Costa Rica",
+        "code": "CR",
+        "emoji": "🇨🇷",
+        "unicode": "U+1F1E8 U+1F1F7",
+        "countryCode": "+506",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Cuba",
+        "code": "CU",
+        "emoji": "🇨🇺",
+        "unicode": "U+1F1E8 U+1F1FA",
+        "countryCode": "+53",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Cape Verde",
+        "code": "CV",
+        "emoji": "🇨🇻",
+        "unicode": "U+1F1E8 U+1F1FB",
+        "countryCode": "+238",
+        "phoneLength": [
+            7,
+            7
+        ]
+    },
+    {
+        "name": "Christmas Island",
+        "code": "CX",
+        "emoji": "🇨🇽",
+        "unicode": "U+1F1E8 U+1F1FD",
+        "countryCode": "+61",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Cyprus",
+        "code": "CY",
+        "emoji": "🇨🇾",
+        "unicode": "U+1F1E8 U+1F1FE",
+        "countryCode": "+357",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Czechia",
+        "code": "CZ",
+        "emoji": "🇨🇿",
+        "unicode": "U+1F1E8 U+1F1FF",
+        "countryCode": "+420",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Germany",
+        "code": "DE",
+        "emoji": "🇩🇪",
+        "unicode": "U+1F1E9 U+1F1EA",
+        "countryCode": "+49",
+        "phoneLength": [
+            10,
+            12
+        ]
+    },
+    {
+        "name": "Djibouti",
+        "code": "DJ",
+        "emoji": "🇩🇯",
+        "unicode": "U+1F1E9 U+1F1EF",
+        "countryCode": "+253",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Denmark",
+        "code": "DK",
+        "emoji": "🇩🇰",
+        "unicode": "U+1F1E9 U+1F1F0",
+        "countryCode": "+45",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Dominica",
+        "code": "DM",
+        "emoji": "🇩🇲",
+        "unicode": "U+1F1E9 U+1F1F2",
+        "countryCode": "+1767",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "Dominican Republic",
+        "code": "DO",
+        "emoji": "🇩🇴",
+        "unicode": "U+1F1E9 U+1F1F4",
+        "countryCode": "+1849",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "Algeria",
+        "code": "DZ",
+        "emoji": "🇩🇿",
+        "unicode": "U+1F1E9 U+1F1FF",
+        "countryCode": "+213",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Ecuador",
+        "code": "EC",
+        "emoji": "🇪🇨",
+        "unicode": "U+1F1EA U+1F1E8",
+        "countryCode": "+593",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Estonia",
+        "code": "EE",
+        "emoji": "🇪🇪",
+        "unicode": "U+1F1EA U+1F1EA",
+        "countryCode": "+372",
+        "phoneLength": [
+            7,
+            8
+        ]
+    },
+    {
+        "name": "Egypt",
+        "code": "EG",
+        "emoji": "🇪🇬",
+        "unicode": "U+1F1EA U+1F1EC",
+        "countryCode": "+20",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "Eritrea",
+        "code": "ER",
+        "emoji": "🇪🇷",
+        "unicode": "U+1F1EA U+1F1F7",
+        "countryCode": "+291",
+        "phoneLength": [
+            7,
+            7
+        ]
+    },
+    {
+        "name": "Spain",
+        "code": "ES",
+        "emoji": "🇪🇸",
+        "unicode": "U+1F1EA U+1F1F8",
+        "countryCode": "+34",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Ethiopia",
+        "code": "ET",
+        "emoji": "🇪🇹",
+        "unicode": "U+1F1EA U+1F1F9",
+        "countryCode": "+251",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Finland",
+        "code": "FI",
+        "emoji": "🇫🇮",
+        "unicode": "U+1F1EB U+1F1EE",
+        "countryCode": "+358",
+        "phoneLength": [
+            9,
+            10
+        ]
+    },
+    {
+        "name": "Fiji",
+        "code": "FJ",
+        "emoji": "🇫🇯",
+        "unicode": "U+1F1EB U+1F1EF",
+        "countryCode": "+679",
+        "phoneLength": [
+            7,
+            7
+        ]
+    },
+    {
+        "name": "Falkland Islands",
+        "code": "FK",
+        "emoji": "🇫🇰",
+        "unicode": "U+1F1EB U+1F1F0",
+        "countryCode": "+500",
+        "phoneLength": [
+            5,
+            5
+        ]
+    },
+    {
+        "name": "Micronesia",
+        "code": "FM",
+        "emoji": "🇫🇲",
+        "unicode": "U+1F1EB U+1F1F2",
+        "countryCode": "+691",
+        "phoneLength": [
+            7,
+            7
+        ]
+    },
+    {
+        "name": "Faroe Islands",
+        "code": "FO",
+        "emoji": "🇫🇴",
+        "unicode": "U+1F1EB U+1F1F4",
+        "countryCode": "+298",
+        "phoneLength": [
+            6,
+            6
+        ]
+    },
+    {
+        "name": "France",
+        "code": "FR",
+        "emoji": "🇫🇷",
+        "unicode": "U+1F1EB U+1F1F7",
+        "countryCode": "+33",
+        "phoneLength": [
+            9,
+            10
+        ]
+    },
+    {
+        "name": "Gabon",
+        "code": "GA",
+        "emoji": "🇬🇦",
+        "unicode": "U+1F1EC U+1F1E6",
+        "countryCode": "+241",
+        "phoneLength": [
+            7,
+            8
+        ]
+    },
+    {
+        "name": "United Kingdom",
+        "code": "GB",
+        "emoji": "🇬🇧",
+        "unicode": "U+1F1EC U+1F1E7",
+        "countryCode": "+44",
+        "phoneLength": [
+            10,
+            11
+        ]
+    },
+    {
+        "name": "Grenada",
+        "code": "GD",
+        "emoji": "🇬🇩",
+        "unicode": "U+1F1EC U+1F1E9",
+        "countryCode": "+1473",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "Georgia",
+        "code": "GE",
+        "emoji": "🇬🇪",
+        "unicode": "U+1F1EC U+1F1EA",
+        "countryCode": "+995",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "French Guiana",
+        "code": "GF",
+        "emoji": "🇬🇫",
+        "unicode": "U+1F1EC U+1F1EB",
+        "countryCode": "+594",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Guernsey",
+        "code": "GG",
+        "emoji": "🇬🇬",
+        "unicode": "U+1F1EC U+1F1EC",
+        "countryCode": "+44",
+        "phoneLength": [
+            10,
+            11
+        ]
+    },
+    {
+        "name": "Ghana",
+        "code": "GH",
+        "emoji": "🇬🇭",
+        "unicode": "U+1F1EC U+1F1ED",
+        "countryCode": "+233",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Gibraltar",
+        "code": "GI",
+        "emoji": "🇬🇮",
+        "unicode": "U+1F1EC U+1F1EE",
+        "countryCode": "+350",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Greenland",
+        "code": "GL",
+        "emoji": "🇬🇱",
+        "unicode": "U+1F1EC U+1F1F1",
+        "countryCode": "+299",
+        "phoneLength": [
+            6,
+            6
+        ]
+    },
+    {
+        "name": "Gambia",
+        "code": "GM",
+        "emoji": "🇬🇲",
+        "unicode": "U+1F1EC U+1F1F2",
+        "countryCode": "+220",
+        "phoneLength": [
+            7,
+            7
+        ]
+    },
+    {
+        "name": "Guinea",
+        "code": "GN",
+        "emoji": "🇬🇳",
+        "unicode": "U+1F1EC U+1F1F3",
+        "countryCode": "+224",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Guadeloupe",
+        "code": "GP",
+        "emoji": "🇬🇵",
+        "unicode": "U+1F1EC U+1F1F5",
+        "countryCode": "+590",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Equatorial Guinea",
+        "code": "GQ",
+        "emoji": "🇬🇶",
+        "unicode": "U+1F1EC U+1F1F6",
+        "countryCode": "+240",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Greece",
+        "code": "GR",
+        "emoji": "🇬🇷",
+        "unicode": "U+1F1EC U+1F1F7",
+        "countryCode": "+30",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "South Georgia & South Sandwich Islands",
+        "code": "GS",
+        "emoji": "🇬🇸",
+        "unicode": "U+1F1EC U+1F1F8",
+        "countryCode": "+500",
+        "phoneLength": [
+            5,
+            5
+        ]
+    },
+    {
+        "name": "Guatemala",
+        "code": "GT",
+        "emoji": "🇬🇹",
+        "unicode": "U+1F1EC U+1F1F9",
+        "countryCode": "+502",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Guam",
+        "code": "GU",
+        "emoji": "🇬🇺",
+        "unicode": "U+1F1EC U+1F1FA",
+        "countryCode": "+1671",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "Guinea-Bissau",
+        "code": "GW",
+        "emoji": "🇬🇼",
+        "unicode": "U+1F1EC U+1F1FC",
+        "countryCode": "+245",
+        "phoneLength": [
+            7,
+            7
+        ]
+    },
+    {
+        "name": "Guyana",
+        "code": "GY",
+        "emoji": "🇬🇾",
+        "unicode": "U+1F1EC U+1F1FE",
+        "countryCode": "+595",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Hong Kong SAR China",
+        "code": "HK",
+        "emoji": "🇭🇰",
+        "unicode": "U+1F1ED U+1F1F0",
+        "countryCode": "+852",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Honduras",
+        "code": "HN",
+        "emoji": "🇭🇳",
+        "unicode": "U+1F1ED U+1F1F3",
+        "countryCode": "+504",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Croatia",
+        "code": "HR",
+        "emoji": "🇭🇷",
+        "unicode": "U+1F1ED U+1F1F7",
+        "countryCode": "+385",
+        "phoneLength": [
+            8,
+            9
+        ]
+    },
+    {
+        "name": "Haiti",
+        "code": "HT",
+        "emoji": "🇭🇹",
+        "unicode": "U+1F1ED U+1F1F9",
+        "countryCode": "+509",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Hungary",
+        "code": "HU",
+        "emoji": "🇭🇺",
+        "unicode": "U+1F1ED U+1F1FA",
+        "countryCode": "+36",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Indonesia",
+        "code": "ID",
+        "emoji": "🇮🇩",
+        "unicode": "U+1F1EE U+1F1E9",
+        "countryCode": "+62",
+        "phoneLength": [
+            10,
+            13
+        ]
+    },
+    {
+        "name": "Ireland",
+        "code": "IE",
+        "emoji": "🇮🇪",
+        "unicode": "U+1F1EE U+1F1EA",
+        "countryCode": "+353",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Israel",
+        "code": "IL",
+        "emoji": "🇮🇱",
+        "unicode": "U+1F1EE U+1F1F1",
+        "countryCode": "+972",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Isle of Man",
+        "code": "IM",
+        "emoji": "🇮🇲",
+        "unicode": "U+1F1EE U+1F1F2",
+        "countryCode": "+44",
+        "phoneLength": [
+            10,
+            11
+        ]
+    },
+    {
+        "name": "India",
+        "code": "IN",
+        "emoji": "🇮🇳",
+        "unicode": "U+1F1EE U+1F1F3",
+        "countryCode": "+91",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "British Indian Ocean Territory",
+        "code": "IO",
+        "emoji": "🇮🇴",
+        "unicode": "U+1F1EE U+1F1F4",
+        "countryCode": "+246",
+        "phoneLength": [
+            7,
+            7
+        ]
+    },
+    {
+        "name": "Iraq",
+        "code": "IQ",
+        "emoji": "🇮🇶",
+        "unicode": "U+1F1EE U+1F1F6",
+        "countryCode": "+964",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "Iran",
+        "code": "IR",
+        "emoji": "🇮🇷",
+        "unicode": "U+1F1EE U+1F1F7",
+        "countryCode": "+98",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "Iceland",
+        "code": "IS",
+        "emoji": "🇮🇸",
+        "unicode": "U+1F1EE U+1F1F8",
+        "countryCode": "+354",
+        "phoneLength": [
+            7,
+            7
+        ]
+    },
+    {
+        "name": "Italy",
+        "code": "IT",
+        "emoji": "🇮🇹",
+        "unicode": "U+1F1EE U+1F1F9",
+        "countryCode": "+39",
+        "phoneLength": [
+            9,
+            10
+        ]
+    },
+    {
+        "name": "Jersey",
+        "code": "JE",
+        "emoji": "🇯🇪",
+        "unicode": "U+1F1EF U+1F1EA",
+        "countryCode": "+44",
+        "phoneLength": [
+            10,
+            11
+        ]
+    },
+    {
+        "name": "Jamaica",
+        "code": "JM",
+        "emoji": "🇯🇲",
+        "unicode": "U+1F1EF U+1F1F2",
+        "countryCode": "+1876",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "Jordan",
+        "code": "JO",
+        "emoji": "🇯🇴",
+        "unicode": "U+1F1EF U+1F1F4",
+        "countryCode": "+962",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Japan",
+        "code": "JP",
+        "emoji": "🇯🇵",
+        "unicode": "U+1F1EF U+1F1F5",
+        "countryCode": "+81",
+        "phoneLength": [
+            10,
+            11
+        ]
+    },
+    {
+        "name": "Kenya",
+        "code": "KE",
+        "emoji": "🇰🇪",
+        "unicode": "U+1F1F0 U+1F1EA",
+        "countryCode": "+254",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Kyrgyzstan",
+        "code": "KG",
+        "emoji": "🇰🇬",
+        "unicode": "U+1F1F0 U+1F1EC",
+        "countryCode": "+996",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Cambodia",
+        "code": "KH",
+        "emoji": "🇰🇭",
+        "unicode": "U+1F1F0 U+1F1ED",
+        "countryCode": "+855",
+        "phoneLength": [
+            8,
+            9
+        ]
+    },
+    {
+        "name": "Kiribati",
+        "code": "KI",
+        "emoji": "🇰🇮",
+        "unicode": "U+1F1F0 U+1F1EE",
+        "countryCode": "+686",
+        "phoneLength": [
+            5,
+            5
+        ]
+    },
+    {
+        "name": "Comoros",
+        "code": "KM",
+        "emoji": "🇰🇲",
+        "unicode": "U+1F1F0 U+1F1F2",
+        "countryCode": "+269",
+        "phoneLength": [
+            7,
+            7
+        ]
+    },
+    {
+        "name": "St. Kitts & Nevis",
+        "code": "KN",
+        "emoji": "🇰🇳",
+        "unicode": "U+1F1F0 U+1F1F3",
+        "countryCode": "+1869",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "North Korea",
+        "code": "KP",
+        "emoji": "🇰🇵",
+        "unicode": "U+1F1F0 U+1F1F5",
+        "countryCode": "+850",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "South Korea",
+        "code": "KR",
+        "emoji": "🇰🇷",
+        "unicode": "U+1F1F0 U+1F1F7",
+        "countryCode": "+82",
+        "phoneLength": [
+            10,
+            11
+        ]
+    },
+    {
+        "name": "Kuwait",
+        "code": "KW",
+        "emoji": "🇰🇼",
+        "unicode": "U+1F1F0 U+1F1FC",
+        "countryCode": "+965",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Cayman Islands",
+        "code": "KY",
+        "emoji": "🇰🇾",
+        "unicode": "U+1F1F0 U+1F1FE",
+        "countryCode": "+ 345",
+        "phoneLength": [
+            7,
+            7
+        ]
+    },
+    {
+        "name": "Kazakhstan",
+        "code": "KZ",
+        "emoji": "🇰🇿",
+        "unicode": "U+1F1F0 U+1F1FF",
+        "countryCode": "+77",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "Laos",
+        "code": "LA",
+        "emoji": "🇱🇦",
+        "unicode": "U+1F1F1 U+1F1E6",
+        "countryCode": "+856",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "Lebanon",
+        "code": "LB",
+        "emoji": "🇱🇧",
+        "unicode": "U+1F1F1 U+1F1E7",
+        "countryCode": "+961",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "St. Lucia",
+        "code": "LC",
+        "emoji": "🇱🇨",
+        "unicode": "U+1F1F1 U+1F1E8",
+        "countryCode": "+1758",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "Liechtenstein",
+        "code": "LI",
+        "emoji": "🇱🇮",
+        "unicode": "U+1F1F1 U+1F1EE",
+        "countryCode": "+423",
+        "phoneLength": [
+            7,
+            7
+        ]
+    },
+    {
+        "name": "Sri Lanka",
+        "code": "LK",
+        "emoji": "🇱🇰",
+        "unicode": "U+1F1F1 U+1F1F0",
+        "countryCode": "+94",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Liberia",
+        "code": "LR",
+        "emoji": "🇱🇷",
+        "unicode": "U+1F1F1 U+1F1F7",
+        "countryCode": "+231",
+        "phoneLength": [
+            7,
+            8
+        ]
+    },
+    {
+        "name": "Lesotho",
+        "code": "LS",
+        "emoji": "🇱🇸",
+        "unicode": "U+1F1F1 U+1F1F8",
+        "countryCode": "+266",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Lithuania",
+        "code": "LT",
+        "emoji": "🇱🇹",
+        "unicode": "U+1F1F1 U+1F1F9",
+        "countryCode": "+370",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Luxembourg",
+        "code": "LU",
+        "emoji": "🇱🇺",
+        "unicode": "U+1F1F1 U+1F1FA",
+        "countryCode": "+352",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Latvia",
+        "code": "LV",
+        "emoji": "🇱🇻",
+        "unicode": "U+1F1F1 U+1F1FB",
+        "countryCode": "+371",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Libya",
+        "code": "LY",
+        "emoji": "🇱🇾",
+        "unicode": "U+1F1F1 U+1F1FE",
+        "countryCode": "+218",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Morocco",
+        "code": "MA",
+        "emoji": "🇲🇦",
+        "unicode": "U+1F1F2 U+1F1E6",
+        "countryCode": "+212",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Monaco",
+        "code": "MC",
+        "emoji": "🇲🇨",
+        "unicode": "U+1F1F2 U+1F1E8",
+        "countryCode": "+377",
+        "phoneLength": [
+            8,
+            9
+        ]
+    },
+    {
+        "name": "Moldova",
+        "code": "MD",
+        "emoji": "🇲🇩",
+        "unicode": "U+1F1F2 U+1F1E9",
+        "countryCode": "+373",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Montenegro",
+        "code": "ME",
+        "emoji": "🇲🇪",
+        "unicode": "U+1F1F2 U+1F1EA",
+        "countryCode": "+382",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "St. Martin",
+        "code": "MF",
+        "emoji": "🇲🇫",
+        "unicode": "U+1F1F2 U+1F1EB",
+        "countryCode": "+590",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Madagascar",
+        "code": "MG",
+        "emoji": "🇲🇬",
+        "unicode": "U+1F1F2 U+1F1EC",
+        "countryCode": "+261",
+        "phoneLength": [
+            9,
+            10
+        ]
+    },
+    {
+        "name": "Marshall Islands",
+        "code": "MH",
+        "emoji": "🇲🇭",
+        "unicode": "U+1F1F2 U+1F1ED",
+        "countryCode": "+692",
+        "phoneLength": [
+            7,
+            7
+        ]
+    },
+    {
+        "name": "North Macedonia",
+        "code": "MK",
+        "emoji": "🇲🇰",
+        "unicode": "U+1F1F2 U+1F1F0",
+        "countryCode": "+389",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Mali",
+        "code": "ML",
+        "emoji": "🇲🇱",
+        "unicode": "U+1F1F2 U+1F1F1",
+        "countryCode": "+223",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Myanmar (Burma)",
+        "code": "MM",
+        "emoji": "🇲🇲",
+        "unicode": "U+1F1F2 U+1F1F2",
+        "countryCode": "+95",
+        "phoneLength": [
+            9,
+            10
+        ]
+    },
+    {
+        "name": "Mongolia",
+        "code": "MN",
+        "emoji": "🇲🇳",
+        "unicode": "U+1F1F2 U+1F1F3",
+        "countryCode": "+976",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Macao SAR China",
+        "code": "MO",
+        "emoji": "🇲🇴",
+        "unicode": "U+1F1F2 U+1F1F4",
+        "countryCode": "+853",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Northern Mariana Islands",
+        "code": "MP",
+        "emoji": "🇲🇵",
+        "unicode": "U+1F1F2 U+1F1F5",
+        "countryCode": "+1670",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "Martinique",
+        "code": "MQ",
+        "emoji": "🇲🇶",
+        "unicode": "U+1F1F2 U+1F1F6",
+        "countryCode": "+596",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Mauritania",
+        "code": "MR",
+        "emoji": "🇲🇷",
+        "unicode": "U+1F1F2 U+1F1F7",
+        "countryCode": "+222",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Montserrat",
+        "code": "MS",
+        "emoji": "🇲🇸",
+        "unicode": "U+1F1F2 U+1F1F8",
+        "countryCode": "+1664",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "Malta",
+        "code": "MT",
+        "emoji": "🇲🇹",
+        "unicode": "U+1F1F2 U+1F1F9",
+        "countryCode": "+356",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Mauritius",
+        "code": "MU",
+        "emoji": "🇲🇺",
+        "unicode": "U+1F1F2 U+1F1FA",
+        "countryCode": "+230",
+        "phoneLength": [
+            7,
+            8
+        ]
+    },
+    {
+        "name": "Maldives",
+        "code": "MV",
+        "emoji": "🇲🇻",
+        "unicode": "U+1F1F2 U+1F1FB",
+        "countryCode": "+960",
+        "phoneLength": [
+            7,
+            7
+        ]
+    },
+    {
+        "name": "Malawi",
+        "code": "MW",
+        "emoji": "🇲🇼",
+        "unicode": "U+1F1F2 U+1F1FC",
+        "countryCode": "+265",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Mexico",
+        "code": "MX",
+        "emoji": "🇲🇽",
+        "unicode": "U+1F1F2 U+1F1FD",
+        "countryCode": "+52",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "Malaysia",
+        "code": "MY",
+        "emoji": "🇲🇾",
+        "unicode": "U+1F1F2 U+1F1FE",
+        "countryCode": "+60",
+        "phoneLength": [
+            9,
+            10
+        ]
+    },
+    {
+        "name": "Mozambique",
+        "code": "MZ",
+        "emoji": "🇲🇿",
+        "unicode": "U+1F1F2 U+1F1FF",
+        "countryCode": "+258",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Namibia",
+        "code": "NA",
+        "emoji": "🇳🇦",
+        "unicode": "U+1F1F3 U+1F1E6",
+        "countryCode": "+264",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "New Caledonia",
+        "code": "NC",
+        "emoji": "🇳🇨",
+        "unicode": "U+1F1F3 U+1F1E8",
+        "countryCode": "+687",
+        "phoneLength": [
+            6,
+            6
+        ]
+    },
+    {
+        "name": "Niger",
+        "code": "NE",
+        "emoji": "🇳🇪",
+        "unicode": "U+1F1F3 U+1F1EA",
+        "countryCode": "+227",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Norfolk Island",
+        "code": "NF",
+        "emoji": "🇳🇫",
+        "unicode": "U+1F1F3 U+1F1EB",
+        "countryCode": "+672",
+        "phoneLength": [
+            6,
+            6
+        ]
+    },
+    {
+        "name": "Nigeria",
+        "code": "NG",
+        "emoji": "🇳🇬",
+        "unicode": "U+1F1F3 U+1F1EC",
+        "countryCode": "+234",
+        "phoneLength": [
+            10,
+            11
+        ]
+    },
+    {
+        "name": "Nicaragua",
+        "code": "NI",
+        "emoji": "🇳🇮",
+        "unicode": "U+1F1F3 U+1F1EE",
+        "countryCode": "+505",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Netherlands",
+        "code": "NL",
+        "emoji": "🇳🇱",
+        "unicode": "U+1F1F3 U+1F1F1",
+        "countryCode": "+31",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Norway",
+        "code": "NO",
+        "emoji": "🇳🇴",
+        "unicode": "U+1F1F3 U+1F1F4",
+        "countryCode": "+47",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Nepal",
+        "code": "NP",
+        "emoji": "🇳🇵",
+        "unicode": "U+1F1F3 U+1F1F5",
+        "countryCode": "+977",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "Nauru",
+        "code": "NR",
+        "emoji": "🇳🇷",
+        "unicode": "U+1F1F3 U+1F1F7",
+        "countryCode": "+674",
+        "phoneLength": [
+            7,
+            7
+        ]
+    },
+    {
+        "name": "Niue",
+        "code": "NU",
+        "emoji": "🇳🇺",
+        "unicode": "U+1F1F3 U+1F1FA",
+        "countryCode": "+683",
+        "phoneLength": [
+            4,
+            4
+        ]
+    },
+    {
+        "name": "New Zealand",
+        "code": "NZ",
+        "emoji": "🇳🇿",
+        "unicode": "U+1F1F3 U+1F1FF",
+        "countryCode": "+64",
+        "phoneLength": [
+            8,
+            9
+        ]
+    },
+    {
+        "name": "Oman",
+        "code": "OM",
+        "emoji": "🇴🇲",
+        "unicode": "U+1F1F4 U+1F1F2",
+        "countryCode": "+968",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Panama",
+        "code": "PA",
+        "emoji": "🇵🇦",
+        "unicode": "U+1F1F5 U+1F1E6",
+        "countryCode": "+507",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Peru",
+        "code": "PE",
+        "emoji": "🇵🇪",
+        "unicode": "U+1F1F5 U+1F1EA",
+        "countryCode": "+51",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "French Polynesia",
+        "code": "PF",
+        "emoji": "🇵🇫",
+        "unicode": "U+1F1F5 U+1F1EB",
+        "countryCode": "+689",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Papua New Guinea",
+        "code": "PG",
+        "emoji": "🇵🇬",
+        "unicode": "U+1F1F5 U+1F1EC",
+        "countryCode": "+675",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Philippines",
+        "code": "PH",
+        "emoji": "🇵🇭",
+        "unicode": "U+1F1F5 U+1F1ED",
+        "countryCode": "+63",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "Pakistan",
+        "code": "PK",
+        "emoji": "🇵🇰",
+        "unicode": "U+1F1F5 U+1F1F0",
+        "countryCode": "+92",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "Poland",
+        "code": "PL",
+        "emoji": "🇵🇱",
+        "unicode": "U+1F1F5 U+1F1F1",
+        "countryCode": "+48",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "St. Pierre & Miquelon",
+        "code": "PM",
+        "emoji": "🇵🇲",
+        "unicode": "U+1F1F5 U+1F1F2",
+        "countryCode": "+508",
+        "phoneLength": [
+            6,
+            6
+        ]
+    },
+    {
+        "name": "Pitcairn Islands",
+        "code": "PN",
+        "emoji": "🇵🇳",
+        "unicode": "U+1F1F5 U+1F1F3",
+        "countryCode": "+872",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Puerto Rico",
+        "code": "PR",
+        "emoji": "🇵🇷",
+        "unicode": "U+1F1F5 U+1F1F7",
+        "countryCode": "+1939",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "Palestinian Territories",
+        "code": "PS",
+        "emoji": "🇵🇸",
+        "unicode": "U+1F1F5 U+1F1F8",
+        "countryCode": "+970",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Portugal",
+        "code": "PT",
+        "emoji": "🇵🇹",
+        "unicode": "U+1F1F5 U+1F1F9",
+        "countryCode": "+351",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Palau",
+        "code": "PW",
+        "emoji": "🇵🇼",
+        "unicode": "U+1F1F5 U+1F1FC",
+        "countryCode": "+680",
+        "phoneLength": [
+            7,
+            7
+        ]
+    },
+    {
+        "name": "Paraguay",
+        "code": "PY",
+        "emoji": "🇵🇾",
+        "unicode": "U+1F1F5 U+1F1FE",
+        "countryCode": "+595",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Qatar",
+        "code": "QA",
+        "emoji": "🇶🇦",
+        "unicode": "U+1F1F6 U+1F1E6",
+        "countryCode": "+974",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Réunion",
+        "code": "RE",
+        "emoji": "🇷🇪",
+        "unicode": "U+1F1F7 U+1F1EA",
+        "countryCode": "+262",
+        "phoneLength": [
+            9,
+            10
+        ]
+    },
+    {
+        "name": "Romania",
+        "code": "RO",
+        "emoji": "🇷🇴",
+        "unicode": "U+1F1F7 U+1F1F4",
+        "countryCode": "+40",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "Serbia",
+        "code": "RS",
+        "emoji": "🇷🇸",
+        "unicode": "U+1F1F7 U+1F1F8",
+        "countryCode": "+381",
+        "phoneLength": [
+            8,
+            9
+        ]
+    },
+    {
+        "name": "Russia",
+        "code": "RU",
+        "emoji": "🇷🇺",
+        "unicode": "U+1F1F7 U+1F1FA",
+        "countryCode": "+7",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "Rwanda",
+        "code": "RW",
+        "emoji": "🇷🇼",
+        "unicode": "U+1F1F7 U+1F1FC",
+        "countryCode": "+250",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Saudi Arabia",
+        "code": "SA",
+        "emoji": "🇸🇦",
+        "unicode": "U+1F1F8 U+1F1E6",
+        "countryCode": "+966",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Solomon Islands",
+        "code": "SB",
+        "emoji": "🇸🇧",
+        "unicode": "U+1F1F8 U+1F1E7",
+        "countryCode": "+677",
+        "phoneLength": [
+            5,
+            7
+        ]
+    },
+    {
+        "name": "Seychelles",
+        "code": "SC",
+        "emoji": "🇸🇨",
+        "unicode": "U+1F1F8 U+1F1E8",
+        "countryCode": "+248",
+        "phoneLength": [
+            7,
+            7
+        ]
+    },
+    {
+        "name": "Sudan",
+        "code": "SD",
+        "emoji": "🇸🇩",
+        "unicode": "U+1F1F8 U+1F1E9",
+        "countryCode": "+249",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Sweden",
+        "code": "SE",
+        "emoji": "🇸🇪",
+        "unicode": "U+1F1F8 U+1F1EA",
+        "countryCode": "+46",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Singapore",
+        "code": "SG",
+        "emoji": "🇸🇬",
+        "unicode": "U+1F1F8 U+1F1EC",
+        "countryCode": "+65",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "St. Helena",
+        "code": "SH",
+        "emoji": "🇸🇭",
+        "unicode": "U+1F1F8 U+1F1ED",
+        "countryCode": "+290",
+        "phoneLength": [
+            4,
+            4
+        ]
+    },
+    {
+        "name": "Slovenia",
+        "code": "SI",
+        "emoji": "🇸🇮",
+        "unicode": "U+1F1F8 U+1F1EE",
+        "countryCode": "+386",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Svalbard & Jan Mayen",
+        "code": "SJ",
+        "emoji": "🇸🇯",
+        "unicode": "U+1F1F8 U+1F1EF",
+        "countryCode": "+47",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Slovakia",
+        "code": "SK",
+        "emoji": "🇸🇰",
+        "unicode": "U+1F1F8 U+1F1F0",
+        "countryCode": "+421",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Sierra Leone",
+        "code": "SL",
+        "emoji": "🇸🇱",
+        "unicode": "U+1F1F8 U+1F1F1",
+        "countryCode": "+232",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "San Marino",
+        "code": "SM",
+        "emoji": "🇸🇲",
+        "unicode": "U+1F1F8 U+1F1F2",
+        "countryCode": "+378",
+        "phoneLength": [
+            9,
+            10
+        ]
+    },
+    {
+        "name": "Senegal",
+        "code": "SN",
+        "emoji": "🇸🇳",
+        "unicode": "U+1F1F8 U+1F1F3",
+        "countryCode": "+221",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Somalia",
+        "code": "SO",
+        "emoji": "🇸🇴",
+        "unicode": "U+1F1F8 U+1F1F4",
+        "countryCode": "+252",
+        "phoneLength": [
+            8,
+            9
+        ]
+    },
+    {
+        "name": "Suriname",
+        "code": "SR",
+        "emoji": "🇸🇷",
+        "unicode": "U+1F1F8 U+1F1F7",
+        "countryCode": "+597",
+        "phoneLength": [
+            7,
+            7
+        ]
+    },
+    {
+        "name": "South Sudan",
+        "code": "SS",
+        "emoji": "🇸🇸",
+        "unicode": "U+1F1F8 U+1F1F8",
+        "countryCode": "+211",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "São Tomé & Príncipe",
+        "code": "ST",
+        "emoji": "🇸🇹",
+        "unicode": "U+1F1F8 U+1F1F9",
+        "countryCode": "+239",
+        "phoneLength": [
+            7,
+            7
+        ]
+    },
+    {
+        "name": "El Salvador",
+        "code": "SV",
+        "emoji": "🇸🇻",
+        "unicode": "U+1F1F8 U+1F1FB",
+        "countryCode": "+503",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Syria",
+        "code": "SY",
+        "emoji": "🇸🇾",
+        "unicode": "U+1F1F8 U+1F1FE",
+        "countryCode": "+963",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Eswatini",
+        "code": "SZ",
+        "emoji": "🇸🇿",
+        "unicode": "U+1F1F8 U+1F1FF",
+        "countryCode": "+268",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Turks & Caicos Islands",
+        "code": "TC",
+        "emoji": "🇹🇨",
+        "unicode": "U+1F1F9 U+1F1E8",
+        "countryCode": "+1649",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "Chad",
+        "code": "TD",
+        "emoji": "🇹🇩",
+        "unicode": "U+1F1F9 U+1F1E9",
+        "countryCode": "+235",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Togo",
+        "code": "TG",
+        "emoji": "🇹🇬",
+        "unicode": "U+1F1F9 U+1F1EC",
+        "countryCode": "+228",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Thailand",
+        "code": "TH",
+        "emoji": "🇹🇭",
+        "unicode": "U+1F1F9 U+1F1ED",
+        "countryCode": "+66",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Tajikistan",
+        "code": "TJ",
+        "emoji": "🇹🇯",
+        "unicode": "U+1F1F9 U+1F1EF",
+        "countryCode": "+992",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Tokelau",
+        "code": "TK",
+        "emoji": "🇹🇰",
+        "unicode": "U+1F1F9 U+1F1F0",
+        "countryCode": "+690",
+        "phoneLength": [
+            4,
+            4
+        ]
+    },
+    {
+        "name": "Timor-Leste",
+        "code": "TL",
+        "emoji": "🇹🇱",
+        "unicode": "U+1F1F9 U+1F1F1",
+        "countryCode": "+670",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Turkmenistan",
+        "code": "TM",
+        "emoji": "🇹🇲",
+        "unicode": "U+1F1F9 U+1F1F2",
+        "countryCode": "+993",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Tunisia",
+        "code": "TN",
+        "emoji": "🇹🇳",
+        "unicode": "U+1F1F9 U+1F1F3",
+        "countryCode": "+216",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Tonga",
+        "code": "TO",
+        "emoji": "🇹🇴",
+        "unicode": "U+1F1F9 U+1F1F4",
+        "countryCode": "+676",
+        "phoneLength": [
+            5,
+            7
+        ]
+    },
+    {
+        "name": "Turkey",
+        "code": "TR",
+        "emoji": "🇹🇷",
+        "unicode": "U+1F1F9 U+1F1F7",
+        "countryCode": "+90",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "Trinidad & Tobago",
+        "code": "TT",
+        "emoji": "🇹🇹",
+        "unicode": "U+1F1F9 U+1F1F9",
+        "countryCode": "+1868",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "Tuvalu",
+        "code": "TV",
+        "emoji": "🇹🇻",
+        "unicode": "U+1F1F9 U+1F1FB",
+        "countryCode": "+688",
+        "phoneLength": [
+            6,
+            6
+        ]
+    },
+    {
+        "name": "Taiwan",
+        "code": "TW",
+        "emoji": "🇹🇼",
+        "unicode": "U+1F1F9 U+1F1FC",
+        "countryCode": "+886",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Tanzania",
+        "code": "TZ",
+        "emoji": "🇹🇿",
+        "unicode": "U+1F1F9 U+1F1FF",
+        "countryCode": "+255",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Ukraine",
+        "code": "UA",
+        "emoji": "🇺🇦",
+        "unicode": "U+1F1FA U+1F1E6",
+        "countryCode": "+380",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Uganda",
+        "code": "UG",
+        "emoji": "🇺🇬",
+        "unicode": "U+1F1FA U+1F1EC",
+        "countryCode": "+256",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "United States",
+        "code": "US",
+        "emoji": "🇺🇸",
+        "unicode": "U+1F1FA U+1F1F8",
+        "countryCode": "+1",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "Uruguay",
+        "code": "UY",
+        "emoji": "🇺🇾",
+        "unicode": "U+1F1FA U+1F1FE",
+        "countryCode": "+598",
+        "phoneLength": [
+            8,
+            8
+        ]
+    },
+    {
+        "name": "Uzbekistan",
+        "code": "UZ",
+        "emoji": "🇺🇿",
+        "unicode": "U+1F1FA U+1F1FF",
+        "countryCode": "+998",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Vatican City",
+        "code": "VA",
+        "emoji": "🇻🇦",
+        "unicode": "U+1F1FB U+1F1E6",
+        "countryCode": "+379",
+        "phoneLength": [
+            7,
+            7
+        ]
+    },
+    {
+        "name": "St. Vincent & Grenadines",
+        "code": "VC",
+        "emoji": "🇻🇨",
+        "unicode": "U+1F1FB U+1F1E8",
+        "countryCode": "+1784",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "Venezuela",
+        "code": "VE",
+        "emoji": "🇻🇪",
+        "unicode": "U+1F1FB U+1F1EA",
+        "countryCode": "+58",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "British Virgin Islands",
+        "code": "VG",
+        "emoji": "🇻🇬",
+        "unicode": "U+1F1FB U+1F1EC",
+        "countryCode": "+1284",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "U.S. Virgin Islands",
+        "code": "VI",
+        "emoji": "🇻🇮",
+        "unicode": "U+1F1FB U+1F1EE",
+        "countryCode": "+1340",
+        "phoneLength": [
+            10,
+            10
+        ]
+    },
+    {
+        "name": "Vietnam",
+        "code": "VN",
+        "emoji": "🇻🇳",
+        "unicode": "U+1F1FB U+1F1F3",
+        "countryCode": "+84",
+        "phoneLength": [
+            9,
+            10
+        ]
+    },
+    {
+        "name": "Vanuatu",
+        "code": "VU",
+        "emoji": "🇻🇺",
+        "unicode": "U+1F1FB U+1F1FA",
+        "countryCode": "+678",
+        "phoneLength": [
+            5,
+            7
+        ]
+    },
+    {
+        "name": "Wallis & Futuna",
+        "code": "WF",
+        "emoji": "🇼🇫",
+        "unicode": "U+1F1FC U+1F1EB",
+        "countryCode": "+681",
+        "phoneLength": [
+            6,
+            6
+        ]
+    },
+    {
+        "name": "Samoa",
+        "code": "WS",
+        "emoji": "🇼🇸",
+        "unicode": "U+1F1FC U+1F1F8",
+        "countryCode": "+685",
+        "phoneLength": [
+            5,
+            7
+        ]
+    },
+    {
+        "name": "Yemen",
+        "code": "YE",
+        "emoji": "🇾🇪",
+        "unicode": "U+1F1FE U+1F1EA",
+        "countryCode": "+967",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Mayotte",
+        "code": "YT",
+        "emoji": "🇾🇹",
+        "unicode": "U+1F1FE U+1F1F9",
+        "countryCode": "+262",
+        "phoneLength": [
+            9,
+            10
+        ]
+    },
+    {
+        "name": "South Africa",
+        "code": "ZA",
+        "emoji": "🇿🇦",
+        "unicode": "U+1F1FF U+1F1E6",
+        "countryCode": "+27",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Zambia",
+        "code": "ZM",
+        "emoji": "🇿🇲",
+        "unicode": "U+1F1FF U+1F1F2",
+        "countryCode": "+260",
+        "phoneLength": [
+            9,
+            9
+        ]
+    },
+    {
+        "name": "Zimbabwe",
+        "code": "ZW",
+        "emoji": "🇿🇼",
+        "unicode": "U+1F1FF U+1F1FC",
+        "countryCode": "+263",
+        "phoneLength": [
+            9,
+            9
+        ]
+    }
+]
